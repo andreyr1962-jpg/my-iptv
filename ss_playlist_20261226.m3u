@@ -1,0 +1,431 @@
+#EXTM3U
+#EXTINF:0 type="stream" channelId="125", Первый канал HD
+http://andreyr1962.ddns.net:8002/1:0:19:385:9:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="1", Первый канал
+http://andreyr1962.ddns.net:8002/1:0:16:44D:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="1" shift="2", Первый канал +2
+http://andreyr1962.ddns.net:8002/1:0:16:452:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3955", Центральное телевидение
+http://andreyr1962.ddns.net:8002/1:0:16:70D:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="203", Россия 1 HD
+http://andreyr1962.ddns.net:8002/1:0:19:386:9:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="2", Россия 1
+http://andreyr1962.ddns.net:8002/1:0:16:3E9:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="2" shift="2", Россия 1 +2
+http://andreyr1962.ddns.net:8002/1:0:16:3F7:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="10", Россия 24
+http://andreyr1962.ddns.net:8002/1:0:16:3EE:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5", Россия К
+http://andreyr1962.ddns.net:8002/1:0:16:3ED:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="498", НТВ HD
+http://andreyr1962.ddns.net:8002/1:0:19:387:9:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="6", НТВ
+http://andreyr1962.ddns.net:8002/1:0:16:450:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="6" shift="2", HTB +2
+http://andreyr1962.ddns.net:8002/1:0:16:454:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="11", РЕН ТВ
+http://andreyr1962.ddns.net:8002/1:0:16:3EC:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1" shift="2", PEH TB +2
+http://andreyr1962.ddns.net:8002/1:0:16:45D:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", THT HD
+http://andreyr1962.ddns.net:8002/1:0:19:89F:16:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="16", ТНТ
+http://andreyr1962.ddns.net:8002/1:0:16:45A:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", THT4
+http://andreyr1962.ddns.net:8002/1:0:16:51F:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="12", СТС
+http://andreyr1962.ddns.net:8002/1:0:16:451:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="17", Звезда
+http://andreyr1962.ddns.net:8002/1:0:16:3F5:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="17" shift="2", Звезда +2
+http://andreyr1962.ddns.net:8002/1:0:16:45C:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="2707", ЗВЕЗДА Плюс
+http://andreyr1962.ddns.net:8002/1:0:16:3F8:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="7", Пятый канал
+http://andreyr1962.ddns.net:8002/1:0:16:3EB:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="26", ПЯТНИЦА
+http://andreyr1962.ddns.net:8002/1:0:16:3F1:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="597", Санкт-Петербург
+http://andreyr1962.ddns.net:8002/1:0:16:721:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3876", Суббота!
+http://andreyr1962.ddns.net:8002/1:0:16:529:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="13", ТВЦ
+http://andreyr1962.ddns.net:8002/1:0:16:456:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="138", МИР
+http://andreyr1962.ddns.net:8002/1:0:16:3F2:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="589", МИР 24
+http://andreyr1962.ddns.net:8002/1:0:16:71F:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="8", ТВ-3
+http://andreyr1962.ddns.net:8002/1:0:16:3F0:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="36", 8 канал
+http://andreyr1962.ddns.net:8002/1:0:16:720:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="21", Домашний
+http://andreyr1962.ddns.net:8002/1:0:16:44E:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="169", МУЖСКОЕ КИНО
+http://andreyr1962.ddns.net:8002/1:0:16:72:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="316", РОДНОЕ КИНО
+http://andreyr1962.ddns.net:8002/1:0:16:73:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="2657", Дом Кино Премиум HD
+http://andreyr1962.ddns.net:8002/1:0:19:C9:2:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju TV1000
+http://andreyr1962.ddns.net:8002/1:0:16:4A9E:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju TV1000 action
+http://andreyr1962.ddns.net:8002/1:0:16:4A9F:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju TV1000 русское
+http://andreyr1962.ddns.net:8002/1:0:16:4AA0:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju+ Comedy
+http://andreyr1962.ddns.net:8002/1:0:19:42CE:11:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju+ Megahit
+http://andreyr1962.ddns.net:8002/1:0:19:42CF:11:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju+ Premiere
+http://andreyr1962.ddns.net:8002/1:0:19:42D0:11:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="410", КИНОПРЕМЬЕРА HD
+http://andreyr1962.ddns.net:8002/1:0:19:8A0:16:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="270", КИНОМИКС
+http://andreyr1962.ddns.net:8002/1:0:16:69:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="413", КИНОСВИДАНИЕ
+http://andreyr1962.ddns.net:8002/1:0:16:6A:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="409", КИНОХИТ
+http://andreyr1962.ddns.net:8002/1:0:16:6B:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="194", КИНОКОМЕДИЯ
+http://andreyr1962.ddns.net:8002/1:0:16:6C:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="195", КИНОСЕРИЯ
+http://andreyr1962.ddns.net:8002/1:0:16:71:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", КИНЕКО HD
+http://andreyr1962.ddns.net:8002/1:0:19:42CD:11:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5192", КИНЕКО
+http://andreyr1962.ddns.net:8002/1:0:16:4AAB:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="315", НАШЕ НОВОЕ КИНО
+http://andreyr1962.ddns.net:8002/1:0:16:74:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="1859", КИНОУЖАС
+http://andreyr1962.ddns.net:8002/1:0:16:76:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="568", КИНОСЕМЬЯ
+http://andreyr1962.ddns.net:8002/1:0:16:77:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5212", KinoLiving
+http://andreyr1962.ddns.net:8002/1:0:16:4AAF:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="79", ЕвроКино
+http://andreyr1962.ddns.net:8002/1:0:16:715:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Кино без границ
+http://andreyr1962.ddns.net:8002/1:0:16:4AAA:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3170", СуперГерои
+http://andreyr1962.ddns.net:8002/1:0:16:7A:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="915", Amedia Premium HD
+http://andreyr1962.ddns.net:8002/1:0:19:CB:2:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="2802", Bollywood HD
+http://andreyr1962.ddns.net:8002/1:0:19:CF:2:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="168", ИНДИЙСКОЕ КИНО
+http://andreyr1962.ddns.net:8002/1:0:16:68:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="4517", FlixSnip
+http://andreyr1962.ddns.net:8002/1:0:16:4AA7:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3866", БелРос
+http://andreyr1962.ddns.net:8002/1:0:16:70F:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="44", MCM Top
+http://andreyr1962.ddns.net:8002/1:0:16:711:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="2420", Romance
+http://andreyr1962.ddns.net:8002/1:0:16:52A:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5170", Индия
+http://andreyr1962.ddns.net:8002/1:0:16:7F:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="4518", Star Cinema
+http://andreyr1962.ddns.net:8002/1:0:16:4AB8:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="4825", Star Family
+http://andreyr1962.ddns.net:8002/1:0:16:4AB9:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3920", Hollywood HD
+http://andreyr1962.ddns.net:8002/1:0:19:42D4:11:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="391", Тайны Галактики
+http://andreyr1962.ddns.net:8002/1:0:16:713:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="45", RU.TV
+http://andreyr1962.ddns.net:8002/1:0:16:714:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="308", Travel+Adventure
+http://andreyr1962.ddns.net:8002/1:0:16:716:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="887", История
+http://andreyr1962.ddns.net:8002/1:0:16:718:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3044", Ювелирочка
+http://andreyr1962.ddns.net:8002/1:0:16:719:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="173", Наука
+http://andreyr1962.ddns.net:8002/1:0:16:71A:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="25", BRIDGE
+http://andreyr1962.ddns.net:8002/1:0:16:71D:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3647", Доктор
+http://andreyr1962.ddns.net:8002/1:0:16:51E:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="484", BRIDGE РУССКИЙ ХИТ
+http://andreyr1962.ddns.net:8002/1:0:16:71E:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="958", СОЛНЦЕ
+http://andreyr1962.ddns.net:8002/1:0:16:520:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="153", Москва 24
+http://andreyr1962.ddns.net:8002/1:0:16:723:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="212", Телеканал 360
+http://andreyr1962.ddns.net:8002/1:0:16:524:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5213", Digital Media
+http://andreyr1962.ddns.net:8002/1:0:16:724:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="9", РБК-ТВ
+http://andreyr1962.ddns.net:8002/1:0:16:525:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="53", Моя Планета
+http://andreyr1962.ddns.net:8002/1:0:16:725:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3138", Продвижение
+http://andreyr1962.ddns.net:8002/1:0:16:726:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="14", 2X2
+http://andreyr1962.ddns.net:8002/1:0:16:527:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="23", Ю
+http://andreyr1962.ddns.net:8002/1:0:16:528:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju+ Planet
+http://andreyr1962.ddns.net:8002/1:0:19:42D1:11:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="1729", Shop&Show
+http://andreyr1962.ddns.net:8002/1:0:16:52B:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="24", THT MUSIC
+http://andreyr1962.ddns.net:8002/1:0:16:52C:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", The Explorers
+http://andreyr1962.ddns.net:8002/1:0:16:52F:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="184", Радость моя
+http://andreyr1962.ddns.net:8002/1:0:16:532:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="136", МУЗ
+http://andreyr1962.ddns.net:8002/1:0:16:44F:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="784", ОТР
+http://andreyr1962.ddns.net:8002/1:0:16:453:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="143", RT (английский)
+http://andreyr1962.ddns.net:8002/1:0:16:45B:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="52", 365 дней ТВ
+http://andreyr1962.ddns.net:8002/1:0:16:65:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="42", Европа Плюс ТВ
+http://andreyr1962.ddns.net:8002/1:0:16:67:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="174", Кто есть кто
+http://andreyr1962.ddns.net:8002/1:0:16:6D:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="75", Кухня
+http://andreyr1962.ddns.net:8002/1:0:16:6E:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="150", Ля-минор ТВ
+http://andreyr1962.ddns.net:8002/1:0:16:6F:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="160", Ностальгия
+http://andreyr1962.ddns.net:8002/1:0:16:75:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="209", SHOT TV
+http://andreyr1962.ddns.net:8002/1:0:16:79:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="285", ЖАРА
+http://andreyr1962.ddns.net:8002/1:0:16:7B:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3047", КВН ТВ
+http://andreyr1962.ddns.net:8002/1:0:16:7C:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="274", Blue Hustler
+http://andreyr1962.ddns.net:8002/1:0:16:7E:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="276", Русская ночь
+http://andreyr1962.ddns.net:8002/1:0:16:78:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5053", Brazzers
+http://andreyr1962.ddns.net:8002/1:0:16:4AB5:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5210", BABY TIME
+http://andreyr1962.ddns.net:8002/1:0:16:717:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5217", Red Lips
+http://andreyr1962.ddns.net:8002/1:0:16:712:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="171", Da Vinci
+http://andreyr1962.ddns.net:8002/1:0:16:4A9D:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju Explore
+http://andreyr1962.ddns.net:8002/1:0:16:4AA1:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju History
+http://andreyr1962.ddns.net:8002/1:0:16:4AA2:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju Nature
+http://andreyr1962.ddns.net:8002/1:0:16:4AA3:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="249", ДОМАШНИЕ ЖИВОТНЫЕ
+http://andreyr1962.ddns.net:8002/1:0:16:4AA8:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="222", Усадьба-ТВ
+http://andreyr1962.ddns.net:8002/1:0:16:4AA9:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3884", BOLT
+http://andreyr1962.ddns.net:8002/1:0:16:4AAC:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="379", АРМЕНИЯ ТВ
+http://andreyr1962.ddns.net:8002/1:0:16:4AAD:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5216", Big Planet
+http://andreyr1962.ddns.net:8002/1:0:16:4AAE:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="245", Мама
+http://andreyr1962.ddns.net:8002/1:0:16:4AB0:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Women's Magazine
+http://andreyr1962.ddns.net:8002/1:0:16:4AB1:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5171", .sci-fi
+http://andreyr1962.ddns.net:8002/1:0:16:4AB2:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5173", .black
+http://andreyr1962.ddns.net:8002/1:0:16:4AB3:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="43", Mezzo
+http://andreyr1962.ddns.net:8002/1:0:16:4AB6:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", MAGNAT
+http://andreyr1962.ddns.net:8002/1:0:16:4AB7:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="244", Спас
+http://andreyr1962.ddns.net:8002/1:0:16:3EF:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", RT DE
+http://andreyr1962.ddns.net:8002/1:0:16:3F6:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="557", Грозный
+http://andreyr1962.ddns.net:8002/1:0:16:3F9:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="1104", Известия
+http://andreyr1962.ddns.net:8002/1:0:16:3FA:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="234", HDL
+http://andreyr1962.ddns.net:8002/1:0:19:89E:16:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", TERRA HD
+http://andreyr1962.ddns.net:8002/1:0:19:CA:2:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", <n/a>
+http://andreyr1962.ddns.net:8002/1:0:19:CD:2:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="183", Gulli Girl
+http://andreyr1962.ddns.net:8002/1:0:16:71B:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Kids TV
+http://andreyr1962.ddns.net:8002/1:0:16:51D:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="182", TiJi
+http://andreyr1962.ddns.net:8002/1:0:16:727:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="513", ducktv
+http://andreyr1962.ddns.net:8002/1:0:16:728:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="20", Карусель
+http://andreyr1962.ddns.net:8002/1:0:16:459:B:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3872", Дикий
+http://andreyr1962.ddns.net:8002/1:0:16:7D:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Детский Мир HD
+http://andreyr1962.ddns.net:8002/1:0:19:57E:E:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3879", CTC Kids HD
+http://andreyr1962.ddns.net:8002/1:0:19:CC:2:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3164", BRIDGE DELUXE
+http://andreyr1962.ddns.net:8002/1:0:19:CE:2:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", САПФИР HD
+http://andreyr1962.ddns.net:8002/1:0:19:D0:2:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Mezzo Live
+http://andreyr1962.ddns.net:8002/1:0:19:42D2:11:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", CuriosityStream
+http://andreyr1962.ddns.net:8002/1:0:19:42D3:11:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="553", МАТЧ! ФУТБОЛ 1 HD
+http://andreyr1962.ddns.net:8002/1:0:19:3719:E:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="554", МАТЧ! ФУТБОЛ 2 HD
+http://andreyr1962.ddns.net:8002/1:0:19:579:E:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="2831", МАТЧ! ФУТБОЛ 3 HD
+http://andreyr1962.ddns.net:8002/1:0:19:57A:E:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="224", МАТЧ! ФУТБОЛ 1
+http://andreyr1962.ddns.net:8002/1:0:16:519:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="415", МАТЧ! ФУТБОЛ 2
+http://andreyr1962.ddns.net:8002/1:0:16:51A:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="273", МАТЧ! ФУТБОЛ 3
+http://andreyr1962.ddns.net:8002/1:0:16:51B:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="157", МАТЧ! АРЕНА
+http://andreyr1962.ddns.net:8002/1:0:16:515:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="81", МАТЧ! БОЕЦ
+http://andreyr1962.ddns.net:8002/1:0:16:516:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="158", МАТЧ! ИГРА
+http://andreyr1962.ddns.net:8002/1:0:16:517:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="84", МАТЧ! СТРАНА
+http://andreyr1962.ddns.net:8002/1:0:16:518:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="447", МАТЧ! ПЛАНЕТА
+http://andreyr1962.ddns.net:8002/1:0:16:70:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="277", МАТЧ ПРЕМЬЕР HD
+http://andreyr1962.ddns.net:8002/1:0:19:57B:E:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", МАТЧ! БОЕЦ HD
+http://andreyr1962.ddns.net:8002/1:0:19:57F:E:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="569", МАТЧ! ИГРА HD
+http://andreyr1962.ddns.net:8002/1:0:19:89A:16:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", МАТЧ! СТРАНА HD
+http://andreyr1962.ddns.net:8002/1:0:19:89B:16:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="4", МАТЧ! HD
+http://andreyr1962.ddns.net:8002/1:0:19:89C:16:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="277", МАТЧ ПРЕМЬЕР
+http://andreyr1962.ddns.net:8002/1:0:16:522:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="85", МАТЧ! АРЕНА HD
+http://andreyr1962.ddns.net:8002/1:0:19:899:16:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="4", МАТЧ!
+http://andreyr1962.ddns.net:8002/1:0:16:3EA:A:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3442", Trace Sport Stars
+http://andreyr1962.ddns.net:8002/1:0:16:70C:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Танцуй!
+http://andreyr1962.ddns.net:8002/1:0:16:70E:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="221", Охота и рыбалка
+http://andreyr1962.ddns.net:8002/1:0:16:710:12:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="5189", СТАРТ ТРИУМФ
+http://andreyr1962.ddns.net:8002/1:0:16:51C:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="631", СТАРТ
+http://andreyr1962.ddns.net:8002/1:0:16:533:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="4516", Мир Баскетбола
+http://andreyr1962.ddns.net:8002/1:0:16:52E:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", ABTO24
+http://andreyr1962.ddns.net:8002/1:0:16:530:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", viju+ Sport
+http://andreyr1962.ddns.net:8002/1:0:16:4AA4:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="156", Extreme Sports
+http://andreyr1962.ddns.net:8002/1:0:16:4AA5:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", <n/a>
+http://andreyr1962.ddns.net:8002/1:0:16:4AB4:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="1561", КОННЫЙ МИР HD
+http://andreyr1962.ddns.net:8002/1:0:19:580:E:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3705", Точка отрыва
+http://andreyr1962.ddns.net:8002/1:0:16:4AA6:13:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="226", KHL Prime
+http://andreyr1962.ddns.net:8002/1:0:19:89D:16:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="80", KHL
+http://andreyr1962.ddns.net:8002/1:0:16:526:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="3877", MMA-TV.com
+http://andreyr1962.ddns.net:8002/1:0:16:52D:D:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="55", Авто Плюс
+http://andreyr1962.ddns.net:8002/1:0:16:66:1:70:1680000:0:0:0:
+#EXTINF:0 type="stream" channelId="16", THT
+http://andreyr1962.ddns.net:8003/1:0:1:6A7:3138:13E:820000:0:0:0:
+#EXTINF:0 type="stream" channelId="1817", TVRUS
+http://andreyr1962.ddns.net:8003/1:0:1:6AB:3138:13E:820000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", TVRUS Plus
+http://andreyr1962.ddns.net:8003/1:0:1:6AC:3138:13E:820000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", CBC_Azerbaycan
+http://andreyr1962.ddns.net:8003/1:0:1:89A:1F4:13E:820000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Current Time
+http://andreyr1962.ddns.net:8003/1:0:1:24:6:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Digilevi info
+http://andreyr1962.ddns.net:8003/1:0:1:3:1:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="1974", ETV
+http://andreyr1962.ddns.net:8003/1:0:1:1:1:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="4206", ETV+
+http://andreyr1962.ddns.net:8003/1:0:1:22:1:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="2677", ETV2
+http://andreyr1962.ddns.net:8003/1:0:1:2:1:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="139", France 24
+http://andreyr1962.ddns.net:8003/1:0:1:2D:6:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Jupiter
+http://andreyr1962.ddns.net:8003/1:0:1:4:1:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", TVP World
+http://andreyr1962.ddns.net:8003/1:0:1:2E:6:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Ukraina24
+http://andreyr1962.ddns.net:8003/1:0:1:1C:6:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="3875", ETV HD
+http://andreyr1962.ddns.net:8003/1:0:1:33:7:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", ETV+ HD
+http://andreyr1962.ddns.net:8003/1:0:1:35:7:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", ETV2 HD
+http://andreyr1962.ddns.net:8003/1:0:1:34:7:20E9:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", HotBird 4K1
+http://andreyr1962.ddns.net:8003/1:0:1:4B9:23F0:13E:820000:0:0:0:
+#EXTINF:0 type="stream" channelId="1", 01 ПЕРВЫЙ КАНАЛ
+http://andreyr1962.ddns.net:8003/1:0:16:3F2:1:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="2", 02 РОССИЯ-1
+http://andreyr1962.ddns.net:8003/1:0:16:3FC:2:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="4", 03 МАТЧ
+http://andreyr1962.ddns.net:8003/1:0:16:406:1:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="6", 04 НТВ
+http://andreyr1962.ddns.net:8003/1:0:16:410:1:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="7", 05 ПЯТЫЙ КАНАЛ
+http://andreyr1962.ddns.net:8003/1:0:16:41A:1:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="5", 06 РОССИЯ-К
+http://andreyr1962.ddns.net:8003/1:0:16:424:1:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="10", 07 РОССИЯ-24
+http://andreyr1962.ddns.net:8003/1:0:16:42E:2:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="20", 08 КАРУСЕЛЬ
+http://andreyr1962.ddns.net:8003/1:0:16:438:1:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="784", 09 ОТР
+http://andreyr1962.ddns.net:8003/1:0:16:442:2:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="13", 10 ТВ Центр
+http://andreyr1962.ddns.net:8003/1:0:16:44C:1:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="11", 11 РЕН ТВ
+http://andreyr1962.ddns.net:8003/1:0:16:7DA:B:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="244", 12 Спас
+http://andreyr1962.ddns.net:8003/1:0:16:7E4:B:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="12", 13 СТС
+http://andreyr1962.ddns.net:8003/1:0:16:7EE:B:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="21", 14 Домашний
+http://andreyr1962.ddns.net:8003/1:0:16:7F8:B:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="8", 15 ТВ3
+http://andreyr1962.ddns.net:8003/1:0:16:802:B:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="26", 16 Пятница
+http://andreyr1962.ddns.net:8003/1:0:16:80C:B:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="17", 17 Звезда
+http://andreyr1962.ddns.net:8003/1:0:16:816:B:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="138", 18 МИР
+http://andreyr1962.ddns.net:8003/1:0:16:820:B:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="16", 19 ТНТ
+http://andreyr1962.ddns.net:8003/1:0:16:82A:B:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="136", 20 МУЗ ТВ
+http://andreyr1962.ddns.net:8003/1:0:16:834:B:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", Радио России
+http://andreyr1962.ddns.net:8003/1:0:2:46A:2:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", ВЕСТИ ФМ
+http://andreyr1962.ddns.net:8003/1:0:2:456:1:2283:EEEE0000:0:0:0:
+#EXTINF:0 type="stream" channelId="-1", МАЯК
+http://andreyr1962.ddns.net:8003/1:0:2:460:1:2283:EEEE0000:0:0:0:
